@@ -137,6 +137,15 @@ Postman and Open Collection request collections.
 - [API reference Accounts data Payments API](https://apis.io/collections/enable-banking/postman-enable-banking-payments-api/)
 - [API reference Accounts data User sessions API](https://apis.io/collections/enable-banking/postman-enable-banking-user-sessions-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Enable Banking Accounts Data Api Phrasing Overlay](https://apis.io/overlays/enable-banking/enable-banking-accounts-data-api-phrasing-overlay/)
+- [Enable Banking Misc Api Phrasing Overlay](https://apis.io/overlays/enable-banking/enable-banking-misc-api-phrasing-overlay/)
+- [Enable Banking Payments Api Phrasing Overlay](https://apis.io/overlays/enable-banking/enable-banking-payments-api-phrasing-overlay/)
+- [Enable Banking User Sessions Api Phrasing Overlay](https://apis.io/overlays/enable-banking/enable-banking-user-sessions-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -179,22 +188,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://enablebanking.com/pricing/)
 - [Changelog](https://enablebanking.com/changelog/)
 - [Blog](https://enablebanking.com/blog/)
+- [Privacy policy](https://enablebanking.com/privacy-policy)
 - [GitHub](https://github.com/enablebanking)
 
 ## API Evangelist rating
 
-**Kin Score 39.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 65.7 |
+| Contract quality | 75.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 61.9 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 26.5** — agent-aware
+**Agent readiness 29.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -205,7 +215,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -219,8 +229,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.4** — Banking & Open Finance
+**Regulatory alignment 8.7** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/enable-banking/](https://apis.io/providers/enable-banking/).
 
