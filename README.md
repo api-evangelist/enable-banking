@@ -188,6 +188,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://enablebanking.com/pricing/)
 - [Changelog](https://enablebanking.com/changelog/)
 - [Blog](https://enablebanking.com/blog/)
+- [Terms of service](https://enablebanking.com/terms/)
 - [Privacy policy](https://enablebanking.com/privacy-policy)
 - [GitHub](https://github.com/enablebanking)
 
